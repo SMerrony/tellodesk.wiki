@@ -11,6 +11,9 @@ Currently supported controllers are:
  * DualShock 3 (Windows only - needs testing)
  * DualShock 4 (Windows and Linux)
  * T-Flight Hotas X (Windows and Linux)
+ * XBox 360 (Windows and Linux - needs testing!)
+
+If your controller is not supported and it is not too obscure, please [raise an issue](https://github.com/SMerrony/tellodesk/issues) and we will try to add it to the next release.
 
 ### Launching TelloDesk
 
@@ -47,7 +50,7 @@ This menu has the Connect and Disconnect controls, and some basic flight functio
 
 ### Navigation
 The Navigation menu is enabled once the drone is connected
-* Set Home Position - this sets, or resets, a 'home' position for the drone.  I.e. the current position is set as 'home' for navigation purposes
+* Set Home Position - this sets, or resets, a 'home' position for the drone; the current position is set as 'home' for navigation purposes
 * Return to Home - automatically fly back to the last-set 'home' position.  *There is no vertical navigation - the drone will attempt to fly at its current level*
 
 ### Track
@@ -59,13 +62,13 @@ TelloDesk stores tracks as comma separated (CSV) files.  You can view or edit th
 There are also two checkbox items below: Show Drone Positions and Show Drone Path - these alter the display on tracks on the Tracker tab.  When Show Drone Positions is ticked, arrows showing the approximate yaw of the drone are drawn on the track at each logged position.  When Show Drone Path is ticked, a line is drawn between each adjacent logged position to clarify the path flown.
 
 ### Imaging
-The Imaging menu is disabled until the drone is connected.
+Here is where photos and videos from the Tello are handled.  The Imaging menu is disabled until the drone is connected.
 * Record Video - a dialog will appear for you to enter the file name for the recorded video, then the live video from the drone will be saved to that file until you stop it via the below command
 * Stop Recording Video
-* Take Photo - also via joystick - requests the drone to take a hi-res photo.  The drone does not always honour the command.  If the drone does take the picture, it is gradually sent to the application where ii is buffered until you save it (see below).  At the bottom right of the TelloDesk window is a count of currently-buffered photos.  If you forget to save the buffered photos, TelloDesk will try to save them for you when it exits.
+* Take Photo - also via joystick - requests the drone to take a hi-res photo.  The drone does not always honour the command.  If the drone does take the picture, it is gradually sent to the application where it is stored in memory until you save it (see below).  At the bottom right of the TelloDesk window is a count of currently-buffered photos.  If you forget to save the buffered photos, TelloDesk will try to save them for you when it exits.
 * Save Photo(s) - any buffered photos (see above) are saved into the data directory specified in Settings
 
-Videos are currently saved in .h264 format which is what the drone emits.  A few desktop players can play this format directly - notably the [MPV video player](https://mpv.io/).  To convert these .h264 files to the more common MP4 format you can use [ffmpeg](https://www.ffmpeg.org/) and a command such as ` ffmpeg.exe -framerate 24 -i <inputName>.h264 -c copy <outputName>.mp4`
+Videos are currently saved in .h264 format which is what the drone emits.  A few desktop players can play this format directly - notably the [MPV video player](https://mpv.io/), and VLC **if correctly configured**.  To convert these .h264 files to the more common MP4 format you can use [ffmpeg](https://www.ffmpeg.org/) and a command such as ` ffmpeg.exe -framerate 24 -i <inputName>.h264 -c copy <outputName>.mp4`
 
 ### Help
 * Joystick Help - shows a pop-up with the joystick command mappings
