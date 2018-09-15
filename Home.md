@@ -19,6 +19,8 @@ If your controller is not supported and it is not too obscure, please [raise an 
 
 Ensure that you have connected via Wifi to the Tello's network.
 
+On Windows - you **must** allow the application full access through your firewall the first time you run it (and if asked, after a re-install).  This access is required to view the video stream from the drone.
+
 Just click on the application icon, or start from a command/shell window in the usual way.
 TelloDesk stores a single settings file `tellodesk.yaml` in the same directory/folder from which you launch the application.
 
