@@ -31,12 +31,12 @@ Close the warning, and go into File | Settings then choose your joystick and dat
 
 ## Menus
 ### File
-#### Settings
-This dialog currently controls two settings for TelloDesk.
-* Joystick - choose a detected device from the dropdown list, then set its type
-* Data Directory - the place where photos, videos and tracks will be stored by default
-
-Hit OK once you have chosen the settings.  If changing the joystick settings then it is probably wise to restart TelloDesk.
+* Settings - This dialog currently controls three settings for TelloDesk.
+  - Joystick - choose a detected device from the dropdown list, then set its type
+  - Data Directory - the place where photos, videos and tracks will be stored by default
+  - Video Mode - Wide means 16:9 aspect but actually shows a smaller field of view (although it may be stabilised).  Restart if you change this.
+  - Hit OK once you have chosen the settings.  If changing the joystick settings then it is probably wise to restart TelloDesk.
+* Exit - quit the programme and save any buffered photos
 
 ### Drone
 This menu has the Connect and Disconnect controls, and some basic flight functions which are disabled unless the drone is connected. The Navigation and Imaging menus are also disabled until the drone is connected.
