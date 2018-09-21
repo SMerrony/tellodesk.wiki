@@ -59,6 +59,7 @@ The Navigation menu is enabled once the drone is connected
 TelloDesk stores tracks as comma separated (CSV) files.  You can view or edit these is a spreadsheet if you wish.
 * Export Current Track as CSV - save the current (live) track
 * Import CSV Track - load a previously-saved track
+* Simplify (Reduce Points) - simplify the current track by eliminating repeated points within 30cm of each other
 * Export Track as PNG (image) - save an image of the currently-shown track in standard PNG format for sharing or printing
 
 There are also two checkbox items below: Show Drone Positions and Show Drone Path - these alter the display on tracks on the Tracker tab.  When Show Drone Positions is ticked, arrows showing the approximate yaw of the drone are drawn on the track at each logged position.  When Show Drone Path is ticked, a line is drawn between each adjacent logged position to clarify the path flown.
