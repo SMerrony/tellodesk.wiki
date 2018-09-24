@@ -26,7 +26,7 @@ The Navigation menu is enabled once the drone is connected
 * Cancel Auto-Flight (RTH) - this commands the drone to cease automatic flight, it is used to abort the above Return to Home function.  The drone should hover in-place.
 
 ### Track
-TelloDesk stores tracks as comma separated (CSV) files.  You can view or edit these is a spreadsheet if you wish.
+TelloDesk stores tracks as comma separated (CSV) files.  You can view or edit these in a spreadsheet if you wish.
 * Export Current Track as CSV - save the current (live) track
 * Import CSV Track - load a previously-saved track
 * Simplify (Reduce Points) - simplify the current track by eliminating repeated points within 30cm of each other

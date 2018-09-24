@@ -31,4 +31,4 @@ Close the warning, and go into File | Settings then choose your joystick and dat
 
 ### Operation
 * [Menus](Menus)
-* [Main Window](MainWindow)
+* [Main Window](MainWindow) and status bar
