@@ -23,6 +23,7 @@ This menu has the Connect and Disconnect controls, and some basic flight functio
 The Navigation menu is enabled once the drone is connected
 * Set Home Position - this sets, or resets, a 'home' position for the drone; the current position is set as 'home' for navigation purposes
 * Return to Home - automatically fly back to the last-set 'home' position.  *There is no vertical navigation - the drone will attempt to fly at its current level*
+* Cancel Auto-Flight (RTH) - this commands the drone to cease automatic flight, it is used to abort the above Return to Home function.  The drone should hover in-place.
 
 ### Track
 TelloDesk stores tracks as comma separated (CSV) files.  You can view or edit these is a spreadsheet if you wish.
