@@ -30,5 +30,5 @@ The first time you start TelloDesk in a new installation it will pop up a warnin
 Close the warning, and go into File | Settings then choose your joystick and data directory (see below).
 
 ### Operation
-* [Menus](Menus.md)
+* [Menus](Menus)
 * 
