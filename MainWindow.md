@@ -19,6 +19,11 @@ Some warnings may be superimposed on the video feed, in order of priority they a
 * Wifi Strength Below 50%
 * Low Light - position holding, tracking and automatic flight will be unreliable
 
+### Status
+The Status tab shows some detailed information sent by the drone when it is connected.
+* The Yaw field is derived from IMU data
+* The X-, Y-, and Z-Positions are from the VMO (visual positioning system) data
+
 ### Tracker
 The Tracker chart shows an overhead view of the drone's flight path as reported by the on-board sensors.
 
